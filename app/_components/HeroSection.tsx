@@ -12,7 +12,7 @@ const facts = [
 const terminalDots = ['var(--yellow)', 'var(--green)', 'var(--red)'];
 
 const stats = [
-	{ n: '7年+', label: 'Web開発の実務', tone: 'var(--yellow)', rotate: -1.2 },
+	{ n: '10年', label: 'Web開発の実務', tone: 'var(--yellow)', rotate: -1.2 },
 	{ n: '6本', label: '公開中の個人開発', tone: 'var(--green)', rotate: 0.9 },
 	{ n: '2面', label: 'フロント＆サーバー', tone: '#7fc7ff', rotate: -0.7 },
 ];
@@ -37,7 +37,7 @@ export default function HeroSection() {
 						<span className={styles.keepAll}>いっしょに。</span>
 					</h1>
 					<p className={styles.heroLead}>
-						バックエンド7年、フロントはReact / Next.js /
+						Web開発10年、フロントはReact / Next.js /
 						TypeScript。既存システムの改善から新規実装まで、小さくつくって早く届けて、壊れにくい状態でお渡しします。
 					</p>
 					<div className={styles.heroActions}>

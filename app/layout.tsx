@@ -6,7 +6,7 @@ import { Suspense } from 'react';
 export const metadata: Metadata = {
 	title: 'OKI — Web Engineer Portfolio',
 	description:
-		'バックエンド7年、フロントはReact / Next.js / TypeScript。既存システムの改善から新規実装まで、小さくつくって早く届けて、壊れにくい状態でお渡しします。業務委託・スポット相談を受付中です。',
+		'Web開発10年、フロントはReact / Next.js / TypeScript。既存システムの改善から新規実装まで、小さくつくって早く届けて、壊れにくい状態でお渡しします。業務委託・スポット相談を受付中です。',
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
