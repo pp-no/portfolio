@@ -1,10 +1,10 @@
 import React from 'react';
 import SiteHeader from './_components/SiteHeader';
 import HeroSection from './_components/HeroSection';
-import TechTicker from './_components/TechTicker';
+import StorySection from './_components/StorySection';
 import WorksSection from './_components/WorksSection';
-import AboutSection from './_components/AboutSection';
-import HowIWorkSection from './_components/HowIWorkSection';
+import SkillsSection from './_components/SkillsSection';
+import WaySection from './_components/WaySection';
 import ContactSection from './_components/ContactSection';
 import SiteFooter from './_components/SiteFooter';
 import styles from './_components/portfolio.module.css';
@@ -18,10 +18,10 @@ export default function Page() {
 			<SiteHeader />
 			<main id="main">
 				<HeroSection />
-				<TechTicker />
+				<StorySection />
 				<WorksSection />
-				<AboutSection />
-				<HowIWorkSection />
+				<SkillsSection />
+				<WaySection />
 				<ContactSection />
 			</main>
 			<SiteFooter />

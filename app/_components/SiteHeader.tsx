@@ -2,9 +2,9 @@ import React from 'react';
 import styles from './portfolio.module.css';
 
 const navItems = [
+	{ href: '#story', label: 'これまで' },
 	{ href: '#work', label: 'つくったもの' },
-	{ href: '#about', label: 'できること' },
-	{ href: '#way', label: '進めかた' },
+	{ href: '#way', label: '働き方' },
 ];
 
 export default function SiteHeader() {
@@ -12,10 +12,8 @@ export default function SiteHeader() {
 		<header className={styles.header}>
 			<div className={styles.headerInner}>
 				<a href="#home" className={styles.logo} aria-label="OKI ホーム">
-					<span className={styles.logoMark} aria-hidden="true">
-						O
-					</span>
-					<span className={styles.logoText}>OKI</span>
+					<span className={styles.logoName}>OKI</span>
+					<span className={styles.logoRole}>Webエンジニア</span>
 				</a>
 				<nav className={styles.nav} aria-label="メインナビゲーション">
 					{navItems.map(item => (
@@ -24,7 +22,7 @@ export default function SiteHeader() {
 						</a>
 					))}
 					<a href="#contact" className={styles.navCta}>
-						相談してみる
+						ご相談はこちら
 					</a>
 				</nav>
 			</div>

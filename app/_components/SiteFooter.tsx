@@ -5,8 +5,10 @@ export default function SiteFooter() {
 	return (
 		<footer className={styles.footer}>
 			<div className={styles.footerInner}>
-				<span>© {new Date().getFullYear()} OKI — ここまで見てくれてありがとう！</span>
-				<span className={styles.footerStack}>Next.js &amp; TypeScript</span>
+				<span>© {new Date().getFullYear()} OKI</span>
+				<span className={styles.footerThanks}>
+					最後まで読んでいただき、ありがとうございました。
+				</span>
 			</div>
 		</footer>
 	);

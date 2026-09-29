@@ -11,8 +11,8 @@ type Props = {
 /**
  * スクロールで一度だけフェードインさせるラッパー。
  *
- * カード側が持つ rotate() を壊さないよう、ラッパーは opacity と translateY だけを
- * 動かし、transform の指定を中の要素と共有しない。
+ * className を渡すと、このラッパー自身がレイアウト（グリッド行やカード枠）を
+ * 兼ねる。opacity と translate だけを動かすので、中の要素の transform を壊さない。
  */
 const Reveal: React.FC<Props> = ({ children, className }) => {
 	const ref = useRef<HTMLDivElement>(null);
@@ -35,7 +35,7 @@ const Reveal: React.FC<Props> = ({ children, className }) => {
 					io.unobserve(entry.target);
 				});
 			},
-			{ rootMargin: '0px 0px -8% 0px', threshold: 0.05 },
+			{ rootMargin: '0px 0px -6% 0px', threshold: 0.05 },
 		);
 
 		io.observe(el);
