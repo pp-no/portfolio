@@ -12,6 +12,10 @@ const skills = [
 		text: 'PHP、ASP.NET C#、C++、Java（Spring Boot）、Ruby on Rails、SQL',
 	},
 	{
+		label: 'AI',
+		text: 'ChatGpt、Codex、Claude Code、GitHub Copilot、AIを使ったコードレビュー・設計書作成・ワークフロー設計',
+	},
+	{
 		label: '改善・運用',
 		text: 'Node.js、REST API、リファクタリング、パフォーマンス改善、CI/CD、Docker',
 	},

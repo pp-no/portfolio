@@ -6,7 +6,7 @@ const mailLink = `mailto:onryki.work@gmail.com?subject=${encodeURIComponent(
 	'お問い合わせ（ポートフォリオ）',
 )}&body=${encodeURIComponent('お名前：\nご用件：\n')}`;
 
-const meta = ['onryki.work@gmail.com', 'フルリモート（日本）', '稼働：ご相談ください'];
+const meta = ['', 'フルリモート（日本）', '稼働：ご相談ください'];
 
 export default function ContactSection() {
 	return (
