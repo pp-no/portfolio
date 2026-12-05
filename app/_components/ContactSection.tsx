@@ -6,13 +6,13 @@ const mailLink = `mailto:onryki.work@gmail.com?subject=${encodeURIComponent(
 	'お問い合わせ（ポートフォリオ）',
 )}&body=${encodeURIComponent('お名前：\nご用件：\n')}`;
 
-const meta = ['', 'フルリモート（日本）', '稼働：ご相談ください'];
+const meta = ['フルリモート（日本）', '稼働：ご相談ください'];
 
 export default function ContactSection() {
 	return (
-		<section id="contact" className={styles.contact}>
-			<Reveal>
-				<div className={styles.contactPanel}>
+		<section id="contact" className={styles.ruled}>
+			<div className={styles.shell}>
+				<Reveal>
 					<h2 className={styles.contactTitle}>
 						いまお困りのことから、
 						<br />
@@ -22,14 +22,14 @@ export default function ContactSection() {
 						業務委託・副業・スポットでのご相談まで承ります。要件が固まっていない段階でも大丈夫です。通常1営業日以内にお返事します。
 					</p>
 					<div className={styles.contactActions}>
-						<a href={mailLink} className={`${styles.btn} ${styles.contactBtnMail}`}>
+						<a href={mailLink} className={styles.textLink}>
 							メールを書く
 						</a>
 						<a
 							href="https://github.com/pp-no"
 							target="_blank"
 							rel="noopener noreferrer"
-							className={`${styles.btn} ${styles.contactBtnGithub}`}
+							className={styles.textLink}
 						>
 							GitHub を見る
 						</a>
@@ -39,8 +39,8 @@ export default function ContactSection() {
 							<span key={item}>{item}</span>
 						))}
 					</div>
-				</div>
-			</Reveal>
+				</Reveal>
+			</div>
 		</section>
 	);
 }

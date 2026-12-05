@@ -1,0 +1,60 @@
+/* 初期値は非表示。Loader のスクリプトが data-intro="play" を付けたときだけ出す */
+.loader {
+	display: none;
+	position: fixed;
+	inset: 0;
+	z-index: 200;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 24px;
+	background: #0c0c0c;
+	color: #ffffff;
+	animation: loaderOut 0.6s ease 2.2s forwards;
+}
+:global(html[data-intro='play']) .loader {
+	display: flex;
+}
+.name {
+	/* letter-spacing の分だけ左に寄るので、同じ幅を左に足して中央にそろえる */
+	padding-left: 0.5em;
+	font: 400 28px/1 var(--en);
+	letter-spacing: 0.5em;
+	animation: nameIn 0.6s ease both;
+}
+.track {
+	position: relative;
+	width: 140px;
+	height: 1px;
+	background: rgba(255, 255, 255, 0.25);
+}
+.fill {
+	position: absolute;
+	inset: 0;
+	background: #ffffff;
+	transform-origin: left;
+	animation: fillIn 1.7s cubic-bezier(0.6, 0, 0.2, 1) 0.3s both;
+}
+
+@keyframes nameIn {
+	from {
+		opacity: 0;
+	}
+	to {
+		opacity: 1;
+	}
+}
+@keyframes fillIn {
+	from {
+		transform: scaleX(0);
+	}
+	to {
+		transform: scaleX(1);
+	}
+}
+@keyframes loaderOut {
+	to {
+		opacity: 0;
+		visibility: hidden;
+	}
+}

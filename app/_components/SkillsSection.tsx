@@ -27,7 +27,7 @@ const skills = [
 
 export default function SkillsSection() {
 	return (
-		<section id="skills" className={styles.skills}>
+		<section id="skills" className={styles.ruled}>
 			<div className={styles.shell}>
 				<Reveal>
 					<h2 className={styles.sectionTitle}>できること</h2>

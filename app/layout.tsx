@@ -13,7 +13,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
 	const gtmId = process.env.NEXT_PUBLIC_GTM_ID;
 
 	return (
-		<html lang="ja">
+		// 描画前のスクリプトが data-intro を足すため（app/_components/Loader.tsx）
+		<html lang="ja" suppressHydrationWarning>
 			<head>
 				{/* 日本語を含むため Google Fonts の動的サブセット配信を利用する
 				    （next/font で日本語を自己ホストすると全サブセットを取り込むためビルドが極端に重くなる） */}
@@ -23,7 +24,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
 				    Pages Router 向けの no-page-custom-font は該当しない */}
 				{/* eslint-disable-next-line @next/next/no-page-custom-font */}
 				<link
-					href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Zen+Kurenaido&family=Shantell+Sans:wght@500;700;800&display=swap"
+					href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap"
 					rel="stylesheet"
 				/>
 			</head>
