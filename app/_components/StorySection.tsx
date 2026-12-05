@@ -5,7 +5,6 @@ import styles from './portfolio.module.css';
 const timeline = [
 	{
 		when: 'きっかけ',
-		tone: 'var(--yellow)',
 		title: 'はじめて JavaScript を書いたときのことを、いまも覚えています。',
 		paragraphs: [
 			'自分の書いたコードが目の前で動いたときの達成感が、強く印象に残っています。いまもこの仕事を続けている原点です。',
@@ -13,7 +12,6 @@ const timeline = [
 	},
 	{
 		when: '転機',
-		tone: 'var(--red)',
 		title: '通常5年かかる防災システムを、半年で。',
 		paragraphs: [
 			'C++ の防災システム案件に参画しました。本来なら5年規模のプロジェクトを半年で作りきるスケジュール。わからないことは周りの方に聞きまくって、なんとか完成させました。',
@@ -22,7 +20,6 @@ const timeline = [
 	},
 	{
 		when: 'いま',
-		tone: 'var(--green)',
 		title: '画面からサーバーまで、ひと続きで見ています。',
 		paragraphs: [
 			'PHP・ASP.NET C#・C++ でのスクラッチ開発やSQLでのデータ処理を長く経験し、いまはフロントエンドを主軸にしています。APIやデータ設計まで通して考えられるのが強みです。',
@@ -32,7 +29,7 @@ const timeline = [
 
 export default function StorySection() {
 	return (
-		<section id="story" className={styles.story}>
+		<section id="story" className={styles.ruled}>
 			<div className={styles.shell}>
 				<Reveal className={styles.sectionHead}>
 					<h2 className={styles.sectionTitle}>これまでのこと</h2>
@@ -42,11 +39,6 @@ export default function StorySection() {
 				<div className={styles.timeline}>
 					{timeline.map(item => (
 						<Reveal key={item.when} className={styles.timelineRow}>
-							<span
-								className={styles.timelineDot}
-								style={{ background: item.tone }}
-								aria-hidden="true"
-							/>
 							<div className={styles.timelineWhen}>{item.when}</div>
 							<div className={styles.timelineBody}>
 								<h3>{item.title}</h3>

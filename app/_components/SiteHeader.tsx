@@ -2,8 +2,8 @@ import React from 'react';
 import styles from './portfolio.module.css';
 
 const navItems = [
-	{ href: '#story', label: 'これまで' },
 	{ href: '#work', label: 'つくったもの' },
+	{ href: '#story', label: 'これまで' },
 	{ href: '#way', label: '働き方' },
 ];
 
